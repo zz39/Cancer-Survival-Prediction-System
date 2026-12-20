@@ -277,3 +277,7 @@ The models in this project are experimental and use retrospective data. Before a
 ## License
 
 No license file is currently included in this repository. Review the provenance of datasets and models before redistributing or deploying derived artifacts.
+
+## Disclaimer
+
+This tool supports clinical decision-making and is not a substitute for professional judgment. Validate outputs before clinical use.
